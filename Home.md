@@ -13,10 +13,10 @@ If you do not want to use a pre-generated image, you can follow to steps below t
 * If you want to test the image by using qemu, read the instructions printed at the end of image generation, including how to install qemu and how to start it with the image. The iso file is kept under ```/tmp/ubuntu-18.04.2-modified.iso```
 # Continuing with the installation
 Once you boot with the modified iso, you are presented with 4 extra options at the top
-## unencrypted unattented
-## unencrypted semi-unattented
-## encrypted unattented
-## encrypted semi-unattented
+### unencrypted unattented
+### unencrypted semi-unattented
+### encrypted unattented
+### encrypted semi-unattented
 
 The difference between **encrypted** vs **unencrypted** options is if the installation is going to encrypt the installation medium or not.
 
