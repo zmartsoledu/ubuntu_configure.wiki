@@ -1,0 +1,25 @@
+# Pre-Configured Ubuntu installation
+The software and guidance provided here comes under no warranty. We are not responsible for any damage of any kind. The steps are not designed for dual/multi boot. Please feel free to get in touch for any questions/feedback via.zmartsol@gmail.com
+
+## Option a: Using a pre-generated iso image
+You can download the desired image from [this link](https://drive.google.com/open?id=1mwj2Gd7tYOyJ_GqXYH35g-CVoMl_UJV8)
+## Option b: Creating the modified iso image by yourself
+If you do not want to use a pre-generated image, you can follow to steps below to create the image yourself.
+* Download the Ubuntu **server** image of your choice, ie [ubuntu-18.04.2-server-amd64.iso](http://old-releases.ubuntu.com/releases/18.04.2/ubuntu-18.04.2-server-amd64.iso)
+* Clone this repo by ```git clone git@github.com:zmartsoledu/ubuntu_configure.git``` or ```git clone https://github.com/zmartsoledu/ubuntu_configure.git```
+* If you are going to burn the generated image to a pendrive, insert a spare one and get the device name by ```lsblk -do name,tran | grep "usb" | grep -E "^sd" | cut -d" " -f1```. If you are going to use the iso on a virtual machine, you can skip this step.
+* Then, ```cd ubuntu_configure/pre_install```
+* Create the image by ```sudo ./iso_modifier.sh --iso ~/Downloads/ubuntu-18.04.2-server-amd64.iso --usb /dev/sdc```. The the path after **--iso** depends on where you store the original iso image. **--usb** is optional as explained above.
+* If you want to test the image by using qemu, read the instructions printed at the end of image generation, including how to install qemu and how to start it with the image. The iso file is kept under ```/tmp/ubuntu-18.04.2-modified.iso```
+# Continuing with the installation
+Once you boot with the modified iso, you are presented with 4 extra options at the top
+## unencrypted unattented
+## unencrypted semi-unattented
+## encrypted unattented
+## encrypted semi-unattented
+
+The difference between **encrypted** vs **unencrypted** options is if the installation is going to encrypt the installation medium or not.
+
+The difference between the **unattended** vs **semi-unattended** options is, if the installation is going to use default username, password, encryption password and hostname or you are going to be prompted for these values. In either way, rest of the options are selected automatically.
+
+If you pick **unattended**, the **encryption password** is ```ubuntu```, the **username** is ```ubuntu```, **password** is ```ubuntu``` and the **hostname** is ```preseeded```. The installation comes with ssh-server enabled and knowing the hostname might come handy if you want to ssh in after the first boot. Don't worry, you can disable the ssh-server during the **post-installation** steps.
