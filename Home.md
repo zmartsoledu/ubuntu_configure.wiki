@@ -12,7 +12,9 @@ If you do not want to use a pre-generated image, you can follow to steps below t
 * Create the image by ```sudo ./iso_modifier.sh --iso ~/Downloads/ubuntu-18.04.2-server-amd64.iso --usb /dev/sdc```. The the path after **--iso** depends on where you store the original iso image. **--usb** is optional as explained above.
 * If you want to test the image by using qemu, read the instructions printed at the end of image generation, including how to install qemu and how to start it with the image. The iso file is kept under ```/tmp/ubuntu-18.04.2-modified.iso```
 # Creating a bootable usb medium (not required for virtual machine installations)
-You are a bit on your own at this step as there are various different tools on different operating systems to create bootable installation usb mediums. However, you can find some examples below. Obviously, when following the tutorials, you should burn the iso image that you downloaded at **Option a** or generated at **Option b**.
+You are a bit on your own at this step as there are various different tools on different operating systems to create bootable installation usb mediums. However, you can find some examples below. Also, please be careful which device you program the iso on as picking the wrong medium would trash the contents of the target.
+
+Obviously, when following the tutorials, you should burn the iso image that you downloaded at **Option a** or generated at **Option b**, not referenced official/vanilla iso images.
 
 [Windows](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows#0)
 
