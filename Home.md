@@ -51,7 +51,7 @@ Once you log in, either physically or via ssh;
 
     cd ~/ && sudo ./first_boot.sh
 
-    Repeat steps 1 & 2
+    Repeat steps 1
 
     Jump to step 4
 
