@@ -10,7 +10,7 @@ If you do not want to use a pre-generated image, you can follow to steps below t
 * If you are going to burn the generated image to a pendrive, insert a spare one and get the device name by ```lsblk -do name,tran | grep "usb" | grep -E "^sd" | cut -d" " -f1```. If you are going to use the iso on a virtual machine, you can skip this step.
 * Then, ```cd ubuntu_configure/pre_install```
 * Create the image by ```sudo ./iso_modifier.sh --iso ~/Downloads/ubuntu-18.04.2-server-amd64.iso --usb /dev/sdc```. The path after **--iso** depends on where you store the original iso image. **--usb** is optional as explained above.
-* If you want to test the image by using qemu, read the instructions printed at the end of image generation, including how to install qemu and how to start it with the image. The iso file is kept under ```/tmp/ubuntu-18.04.2-modified.iso```
+* If you want to test the image by using qemu, read the instructions printed at the end of image generation, including how to install qemu and start it with the image. The iso file is kept under ```/tmp/ubuntu-18.04.2-modified.iso```
 # Creating a bootable usb medium (not required for virtual machine installations)
 You are a bit on your own at this step as there are various different tools on different operating systems to create bootable installation usb mediums. However, you can find some examples below. Also, please be careful which device you program the iso on as picking the wrong medium would trash the contents of the target.
 
