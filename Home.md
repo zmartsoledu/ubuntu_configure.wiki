@@ -49,6 +49,8 @@ Once you log in, either physically or via ssh;
 
     Restart the PC
 
+    cd ~/ && sudo ./first_boot.sh
+
     Repeat steps 1 & 2
 
     Jump to step 4
