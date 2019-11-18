@@ -1,5 +1,5 @@
 # Pre-Configured Ubuntu installation
-The software and guidance provided here comes under no warranty. We are not responsible for any damage of any kind. The steps are not designed for dual/multi boot. Please feel free to get in touch for any questions/feedback via.zmartsol@gmail.com. Please start the subject of any email with **[ubuntu_configure]**.
+The software and guidance provided here comes under no warranty. We are not responsible for any damage of any kind. The steps are not designed for dual/multi boot. Please feel free to get in touch for any questions/feedback via zmartsol@gmail.com. Please start the subject of any email with **[ubuntu_configure]**.
 
 ## Option a: Using a pre-generated iso image
 You can download the desired image from [this link](https://drive.google.com/open?id=1mwj2Gd7tYOyJ_GqXYH35g-CVoMl_UJV8)
