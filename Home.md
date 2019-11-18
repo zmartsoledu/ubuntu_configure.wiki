@@ -38,3 +38,25 @@ The difference between **encrypted** vs **unencrypted** options is if the instal
 The difference between the **unattended** vs **semi-unattended** options is, if the installation is going to use default username, password, encryption password and hostname or you are going to be prompted for these values. In either way, rest of the options are selected automatically.
 
 If you pick **unattended**, the **encryption password** is ```ubuntu```, the **username** is ```ubuntu```, **password** is ```ubuntu``` and the **hostname** is ```preseeded```. The installation comes with ssh-server enabled and knowing the hostname might come handy if you want to ssh in after the first boot. Don't worry, you can disable the ssh-server during the **post-installation** steps.
+
+# Post installation
+When the installation completes, remove the installation source medium, ie the pendrive or the mounted iso image on the virtual machine, then, restart the system.
+
+Once you log in, either physically or via ssh;
+1. ```cd /home && ./postinstall.sh```
+2. ```cd ~/ubuntu_configure/post_install```
+3. The post installation scripts are conveniently prefixed with numerals and they all need to be executed as ```sudo```. If you picked an _unattended_ installation option, you might want to start with ```sudo ./1_a_user_psswd_mods.sh``` to change the encryption passphrase, default sudo user and its password. If you do so, upon completion,
+
+    Restart the PC
+
+    Repeat steps 1 & 2
+
+    Jump to step 4
+
+4. ```cd ~/ubuntu_configure/post_install && sudo ./1_b_server_extras.sh``` At the end of this step, you'll have your system configured as a headless server. If you do not need a desktop environment, you can stop here. Otherwise, proceed to the next step.
+5. ```cd ~/ubuntu_configure/post_install && sudo ./2_pre_graph.sh && sudo reboot``` This step installs the graphics card driver and the basic desktop environment.
+6. ```cd ~/ubuntu_configure/post_install && sudo ./3_post_graph.sh.sh && sudo reboot``` Installs some commonly used desktop tools. 
+7. ```cd ~/ubuntu_configure/post_install && sudo ./4_graph_optionals.sh && sudo reboot``` Installs optional desktop extras.
+8. ```cd ~/ubuntu_configure/post_install && ./run_manually.sh```
+
+Now you should have completed all the installation and configuration steps. Enjoy your newly setup system and please report and issues encountered to zmartsol@gmail.com with the **[ubuntu_configure]** prefix in the subject.
