@@ -4,7 +4,7 @@ The software and guidance provided here comes under no warranty. We are not resp
 ## Option a: Using a pre-generated iso image
 You can download the desired image from [this link](https://drive.google.com/open?id=1mwj2Gd7tYOyJ_GqXYH35g-CVoMl_UJV8)
 ## Option b: Creating the modified iso image by yourself
-If you do not want to use a pre-generated image, you can follow to steps below to create the image yourself. Especially, if you have security concerns, you can check what the **iso_modifier.sh** does and the contents of the preseeding files copied across. 
+If you do not want to use a pre-generated image, you can follow the steps below to create the image yourself. Especially, if you have security concerns, you can check what the **iso_modifier.sh** does and the contents of the preseeding files copied across. 
 * Download the Ubuntu **server** image of your choice, ie [ubuntu-18.04.2-server-amd64.iso](http://old-releases.ubuntu.com/releases/18.04.2/ubuntu-18.04.2-server-amd64.iso)
 * Clone this repo by ```git clone git@github.com:zmartsoledu/ubuntu_configure.git``` or ```git clone https://github.com/zmartsoledu/ubuntu_configure.git```
 * If you are going to burn the generated image to a pendrive, insert a spare one and get the device name by ```lsblk -do name,tran | grep "usb" | grep -E "^sd" | cut -d" " -f1```. If you are going to use the iso on a virtual machine, you can skip this step.
