@@ -53,9 +53,9 @@ Once you log in, either physically or via ssh;
 
     cd ~/ && sudo ./first_boot.sh
 
-    Repeat steps 1
+    Repeat step 1
 
-    Jump to step 4
+    Come back here and jump to next step
 
 4. ```cd ~/ubuntu_configure/post_install && sudo ./1_b_server_extras.sh``` At the end of this step, you'll have your system configured as a headless server. If you do not need a desktop environment, you can stop here. Otherwise, proceed to the next step.
 5. ```cd ~/ubuntu_configure/post_install && sudo ./2_pre_graph.sh && sudo reboot``` This step installs the graphics card driver and the basic desktop environment.
