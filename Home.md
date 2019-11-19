@@ -59,8 +59,7 @@ Once you log in, either physically or via ssh;
 
 4. ```cd ~/ubuntu_configure/post_install && sudo ./1_b_server_extras.sh``` At the end of this step, you'll have your system configured as a headless server. If you do not need a desktop environment, you can stop here. Otherwise, proceed to the next step.
 5. ```cd ~/ubuntu_configure/post_install && sudo ./2_pre_graph.sh && sudo reboot``` This step installs the graphics card driver and the basic desktop environment.
-6. ```cd ~/ubuntu_configure/post_install && sudo ./3_post_graph.sh.sh && sudo reboot``` Installs some commonly used desktop tools. 
-7. ```cd ~/ubuntu_configure/post_install && sudo ./4_graph_optionals.sh && sudo reboot``` Installs optional desktop extras.
-8. ```cd ~/ubuntu_configure/post_install && ./run_manually.sh```
+6. ```cd ~/ubuntu_configure/post_install && sudo ./3_post_graph.sh.sh && sudo reboot``` Installs some commonly used desktop tools. When _3_post_graph.sh_ completes, it prompts you for the optional extras. If you say 'Y', then it executes _4_graph_optionals.sh_ automatically.
+7. ```cd ~/ubuntu_configure/post_install && ./run_manually.sh```
 
 Now you should have completed all the installation and configuration steps. Enjoy your newly setup system and please report and issues encountered to zmartsol@gmail.com with the **[ubuntu_configure]** prefix in the subject.
