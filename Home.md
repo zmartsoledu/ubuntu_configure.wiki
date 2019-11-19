@@ -33,7 +33,7 @@ Once you boot with the modified iso, you are presented with 4 extra options at t
 ### encrypted unattented
 ### encrypted semi-unattented
 
-If you are using a system with a graphics device attached, you can skip this paragraph. However, if you have a serial output only, you should see the grub menu on the serial terminal as well. So, highlight the option you want to continue with, press _e_ or _F6_ depending on the active grub type, add _console=ttyS0,9600 _ before the _file=_ text where _ttyS0_ is the serial device name and might be different on your system, so is the baud rate, then hit _CTRL-X_ or _enter_ to boot with the serial io.
+If you are using a system with a graphics device attached, you can skip this paragraph. However, if you have a serial output only, you should see the grub menu on the serial terminal as well. So, highlight the option you want to continue with, press _e_ or _F6_ depending on the active grub type, add _console=ttyS0,9600_ before the _file=_ text where _ttyS0_ is the serial device name and might be different on your system, so is the baud rate, then hit _CTRL-X_ or _enter_ to boot with the serial io.
 
 The difference between **encrypted** vs **unencrypted** options is if the installation is going to encrypt the installation medium or not.
 
