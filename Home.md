@@ -37,9 +37,9 @@ If you are using a system with a graphics device attached, you can skip this par
 
 The difference between **encrypted** vs **unencrypted** options is if the installation is going to encrypt the installation medium or not.
 
-The difference between the **unattended** vs **semi-unattended** options is, if the installation is going to use default username, password, encryption password and hostname or you are going to be prompted for these values. In either way, rest of the options are selected automatically.
+The difference between the **unattended** vs **semi-unattended** options is, if the installation is going to use default username, password, encryption passphrase and hostname or you are going to be prompted for these values. In either way, rest of the options are selected automatically.
 
-If you pick **unattended**, the **encryption password** is ```ubuntu```, the **username** is ```ubuntu```, **password** is ```ubuntu``` and the **hostname** is ```preseeded```. The installation comes with ssh-server enabled and knowing the hostname might come handy if you want to ssh in after the first boot. Don't worry, you can disable the ssh-server during the **post-installation** steps.
+If you pick **unattended**, the **encryption passphrase** is ```ubuntu```, the **username** is ```ubuntu```, **password** is ```ubuntu``` and the **hostname** is ```preseeded```. The installation comes with ssh-server enabled and knowing the hostname might come handy if you want to ssh in after the first boot. Don't worry, you can disable the ssh-server during the **post-installation** steps.
 
 # Post installation
 When the installation completes, remove the installation source medium, ie the pendrive or the mounted iso image on the virtual machine, then, restart the system.
