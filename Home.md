@@ -63,4 +63,5 @@ Once you log in, either physically or via ssh;
 7. ```cd ~/ubuntu_configure/post_install && sudo ./3_post_graph.sh.sh && sudo reboot``` Installs some commonly used desktop tools. When _3_post_graph.sh_ completes, it prompts you for the optional extras. If you say 'Y', then it executes _4_graph_optionals.sh_ automatically.
 8. ```cd ~/ubuntu_configure/post_install && ./run_manually.sh```
 
-Now you should have completed all the installation and configuration steps. Enjoy your newly setup system and please report and issues encountered to zmartsol@gmail.com with the **[ubuntu_configure]** prefix in the subject.
+Now you should have completed all the installation and configuration steps. Enjoy your newly setup system and please report and issues encountered to zmartsol@gmail.com with the **[ubuntu_configure]** prefix in the subject. 
+You should have an ```install.log``` file in the ```post_install`` folder which holds the installation logs. It might be handy to debug any issues and I'd appreciate if you could attach it to your emails, where available.
