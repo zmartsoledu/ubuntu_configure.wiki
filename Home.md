@@ -64,4 +64,4 @@ Once you log in, either physically or via ssh;
 8. ```cd ~/ubuntu_configure/post_install && ./run_manually.sh```
 
 Now you should have completed all the installation and configuration steps. Enjoy your newly setup system and please report and issues encountered to zmartsol@gmail.com with the **[ubuntu_configure]** prefix in the subject. 
-You should have an ```install.log``` file in the ```post_install`` folder which holds the installation logs. It might be handy to debug any issues and I'd appreciate if you could attach it to your emails, where available.
+You should have an ```install.log``` file in the ```post_install``` folder which holds the installation logs. It might be handy to debug any issues and I'd appreciate if you could attach it to your emails, where available.
